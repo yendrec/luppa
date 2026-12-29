@@ -1,0 +1,2 @@
+# luppa
+Powiększanie małych opisów
