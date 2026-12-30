@@ -1,87 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout
+<FrameLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res/auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#000000">
 
     <androidx.camera.view.PreviewView
         android:id="@+id/previewView"
-        android:layout_width="0dp"
-        android:layout_height="0dp"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
 
     <ImageView
         android:id="@+id/frozenView"
-        android:layout_width="0dp"
-        android:layout_height="0dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
         android:scaleType="fitCenter"
         android:visibility="gone"
-        android:contentDescription="Zamrożony obraz"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        android:contentDescription="Zamrożony obraz" />
 
     <TextView
         android:id="@+id/zoomLabel"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="1.0x"
-        android:textColor="#FFFFFF"
-        android:textSize="16sp"
-        android:textStyle="bold"
+        android:layout_gravity="end|bottom"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="470dp"
         android:background="#80000000"
         android:paddingHorizontal="10dp"
         android:paddingVertical="4dp"
-        android:layout_marginBottom="16dp"
-        app:layout_constraintBottom_toTopOf="@id/zoomSlider"
-        app:layout_constraintStart_toStartOf="@id/flashButton"
-        app:layout_constraintEnd_toEndOf="@id/flashButton" />
+        android:text="1.0x"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold" />
 
     <SeekBar
         android:id="@+id/zoomSlider"
         android:layout_width="220dp"
         android:layout_height="48dp"
+        android:layout_gravity="end|bottom"
+        android:layout_marginEnd="-62dp"
+        android:layout_marginBottom="340dp"
         android:max="100"
         android:progress="0"
-        android:rotation="-90"
         android:progressTint="#FFEB3B"
-        android:thumbTint="#FFEB3B"
-        android:layout_marginEnd="-62dp"
-        android:layout_marginBottom="96dp"
-        app:layout_constraintBottom_toTopOf="@id/freezeButton"
-        app:layout_constraintEnd_toEndOf="parent" />
+        android:rotation="-90"
+        android:thumbTint="#FFEB3B" />
 
     <Button
         android:id="@+id/freezeButton"
         android:layout_width="64dp"
         android:layout_height="52dp"
-        android:text="❚❚"
-        android:textSize="18sp"
-        android:textColor="#000000"
-        android:backgroundTint="#FFFFFF"
+        android:layout_gravity="end|bottom"
         android:layout_marginEnd="20dp"
-        android:layout_marginBottom="14dp"
-        app:layout_constraintBottom_toTopOf="@id/flashButton"
-        app:layout_constraintEnd_toEndOf="parent" />
+        android:layout_marginBottom="176dp"
+        android:backgroundTint="#FFFFFF"
+        android:text="||"
+        android:textColor="#000000"
+        android:textSize="18sp" />
 
     <ImageButton
         android:id="@+id/flashButton"
         android:layout_width="64dp"
         android:layout_height="64dp"
-        android:src="@drawable/ic_bulb_off"
-        android:backgroundTint="#FFFFFF"
-        android:contentDescription="Latarka"
-        android:scaleType="centerInside"
-        android:padding="16dp"
+        android:layout_gravity="end|bottom"
         android:layout_marginEnd="20dp"
         android:layout_marginBottom="96dp"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        android:backgroundTint="#FFFFFF"
+        android:contentDescription="Latarka"
+        android:padding="16dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_bulb_off" />
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>
